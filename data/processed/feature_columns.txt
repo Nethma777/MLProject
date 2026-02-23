@@ -1,0 +1,11 @@
+location_id
+temperature_2m_max
+temperature_2m_min
+temperature_mean
+precipitation_sum
+precipitation_rolling_1d
+precipitation_rolling_3d
+precipitation_rolling_7d
+antecedent_precip_index
+heavy_rain_day
+wind_speed_10m_max
